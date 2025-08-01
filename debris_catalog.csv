@@ -1,0 +1,13 @@
+altitude_km,velocity_km_s,size_m,source
+500,7.8,0.05,fragmentation
+800,7.6,0.3,rocket_body
+36000,3.1,1.5,satellite
+20000,3.9,0.2,satellite
+400,7.9,0.02,fragmentation
+12000,4.1,0.6,rocket body
+25000,2.5,1.0,rocket body
+30000,2.0,1.2,satellite
+18000,3.2,0.4,fragmentation
+1000,7.5,0.07,fragmentation
+34000,2.2,0.8,satellite
+1500,7.7,0.1,fragmentation
